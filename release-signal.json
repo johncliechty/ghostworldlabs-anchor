@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.0",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-01T03:00:29Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.0/Anchor.zip",
+  "core_sha256": "a3:31:84:98:1a:30:86:55:d0:85:f2:9f:3f:ff:1f:bd:05:bf:f7:06:ce:9f:7c:91:72:f5:02:af:97:1d:46:98",
+  "notes": "Anchor v2.4.0 \u2014 Full AI Cockpits, Pinned Compiled Fence, Safe Auto-Cutover with Rollback & Responsive Parallel Processing Controls",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "b8:11:b3:8f:22:de:03:5c:e5:71:d3:ec:35:d4:0f:1d:d4:fa:16:ed:73:80:a4:71:77:7a:c9:4f:12:11:51:6c",
+  "install_merkle_sha256": "cf:3f:6a:19:90:4c:f2:59:e7:69:26:12:76:ea:6a:bb:eb:bf:e5:f1:6d:ee:5b:76:4b:22:62:91:7f:86:43:3e",
+  "signature": "6d:12:67:8a:18:e1:38:1c:e1:30:f7:e8:07:fd:58:31:9e:09:8a:6b:fa:37:9b:3d:c7:a5:84:0d:65:79:36:fd:d9:7b:9b:76:6e:6a:ab:cb:3d:4e:6a:e5:90:a0:0f:05:c4:c8:c4:1d:6c:2d:76:95:8d:03:61:98:6e:2d:d5:0d"
+}
