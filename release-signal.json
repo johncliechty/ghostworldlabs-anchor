@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.3.0",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-01T00:13:36Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.3.0/Anchor.zip",
+  "core_sha256": "f7:61:9a:94:77:e5:36:4e:54:a7:eb:90:e8:83:75:f8:e7:a1:71:f6:ac:6d:9f:14:20:bb:51:4a:34:67:ea:b2",
+  "notes": "Anchor v2.3.0 Closed-Source Collaborator Binary Release: Simplified 1-Click Google & Websites UI, Compiled Gate Spawner Fix, Unified Anchor/data State Root & Legacy Slot Carry-Forward, NTFS Junction Protection, Desk Deduplication, and Preserved v2.x Releases.",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "94:95:87:69:c2:68:bc:7f:8c:ad:df:46:26:94:6f:5a:c4:a2:77:65:a6:40:73:b9:bb:f0:6b:e1:99:c5:fa:45",
+  "install_merkle_sha256": "c8:27:af:84:1a:26:ee:c9:9b:0e:fe:46:fe:7b:42:d7:56:56:0b:88:6c:a7:a4:4d:d5:0e:9d:d0:41:e2:3d:c8",
+  "signature": "05:62:27:50:c8:0d:d5:e4:de:36:e6:96:6c:f7:82:9b:e4:6e:71:70:e4:aa:58:4a:83:1d:72:ff:c4:7d:d8:18:4f:5d:c8:0b:5c:d9:37:8e:3d:6b:11:f8:15:bf:a8:56:b4:3e:94:77:ba:fd:06:52:e5:00:d7:99:05:98:d1:02"
+}
