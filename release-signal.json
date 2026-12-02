@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.1",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-02T01:10:19Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.1/Anchor.zip",
+  "core_sha256": "e4:94:d0:bf:17:bb:68:7f:92:2a:94:79:c7:53:87:c9:71:b7:8a:63:68:91:11:cf:40:0a:eb:94:c0:f6:fd:f4",
+  "notes": "Anchor v2.4.1 \u2014 Unified Cloud & Web Resources Tile, Live Processing Pill & Full AI Cockpits",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "53:15:fc:fb:99:f5:06:3a:40:ce:0d:36:a3:8a:63:b1:6c:b5:c5:5d:b1:5e:3c:e8:e5:99:5e:16:76:fd:5d:0c",
+  "install_merkle_sha256": "f7:5b:df:2b:66:c1:3a:bd:56:be:e9:18:84:06:7f:59:38:af:66:15:1d:2d:2c:c7:88:51:dc:88:49:ae:09:27",
+  "signature": "43:43:3a:29:06:82:51:66:e6:1a:16:24:55:40:d8:0d:d9:69:e7:1a:81:a8:6c:7f:93:1f:38:ad:1f:f6:1a:db:1f:c2:31:3f:05:91:4d:7e:72:2c:ff:c0:c8:31:58:ca:0f:f0:75:a4:c3:b2:90:0e:d2:88:0e:0c:ec:c6:ce:0f"
+}
