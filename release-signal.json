@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.3",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-03T14:25:03Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.3/Anchor.zip",
+  "core_sha256": "30:0d:86:ca:29:6a:3f:37:84:13:9b:3b:ed:70:e9:8f:fa:29:65:79:a9:63:b0:28:3c:4b:5e:54:d2:02:a8:0e",
+  "notes": "Anchor v2.4.3 \u2014 Collaborator Fixes, 1-Click Chrome Gmail/Calendar, System-Wide Light Mode, Cave File Drop, Processing Liveness & Anvil Scope-Drift Recovery",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "4f:4b:32:a3:2c:c6:2f:60:8e:87:fe:13:65:74:88:3f:25:14:6a:be:cd:b2:d4:e3:d9:ac:4e:d0:3f:ff:09:f2",
+  "install_merkle_sha256": "d8:e6:53:84:bf:83:82:bc:1f:65:64:36:56:30:0a:4f:fa:7b:dd:a0:86:91:2b:c1:af:26:85:ae:40:81:b0:f9",
+  "signature": "fd:aa:97:05:ff:14:90:a3:37:6c:bd:3f:b3:4e:ba:b9:08:36:41:4a:c9:82:71:af:55:31:55:6e:98:9d:b6:ae:da:14:73:ec:79:24:fd:d8:97:4a:f0:32:9e:70:23:fb:f2:5c:0a:18:c1:bd:05:8d:ab:58:0f:be:c3:62:ef:0a"
+}
