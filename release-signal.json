@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.5",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-14T20:49:12Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.5/Anchor.zip",
+  "core_sha256": "ca:c7:9b:f8:c2:64:f5:8d:9d:0b:0f:1f:3b:0f:28:38:eb:96:16:8e:1a:c8:b4:28:9e:ba:fa:4c:3c:33:7e:0f",
+  "notes": "Anchor v2.4.5 \u2014 Chief of Staff & The List Inline Steward Dialogue, Global Task & Calendar Commitment Spine v2, Upward AI Cockpit Plan Reflection & Blue Grab-and-Slide Oval Scrollbars",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "69:f2:5b:39:ea:44:63:8f:94:b2:e2:0a:94:78:6a:6c:04:3e:5a:b2:36:2e:cc:fc:32:6d:66:a1:c1:f4:28:b2",
+  "install_merkle_sha256": "c6:b8:5b:43:73:76:56:db:f4:b8:79:10:f1:bc:8f:96:be:eb:91:26:0a:cd:23:5f:d2:88:69:4f:67:41:70:77",
+  "signature": "60:c5:1a:98:08:c1:5a:aa:55:a0:48:ab:e4:b0:ad:a0:a6:7d:e6:2e:f6:c6:10:52:69:b1:8b:d9:89:26:09:4b:aa:33:01:b9:6b:0b:07:66:67:fc:e8:1f:fa:66:0b:12:91:f8:56:ae:7a:48:9b:3b:ff:96:3e:a7:c2:64:48:08"
+}
