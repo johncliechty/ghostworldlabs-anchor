@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.6",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-17T02:39:55Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.6/Anchor.zip",
+  "core_sha256": "dc:a2:30:3c:bf:1e:a0:db:ee:b0:db:26:f2:27:5f:10:c7:03:47:af:17:6b:4e:5f:ac:ec:45:50:85:dd:7a:3c",
+  "notes": "Anchor v2.4.6 Closed-Source Collaborator Binary Release: Sandboxed Marrow Boards (Five-Door Air-Gap, thin collapsible Cave strip, 100% full-panel tile open, 50/50 Gandalf PDF split, Tier-0 conditional-GET RSS/Atom poller & staggered 2x-daily scheduler), Open-Weight Providers + Left-Rail Blue Oval Slider, Chekhov Monograph Compiler, Nash Skill & Processing/Post Processing/Tailscale Anvil Fixes.",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "93:cd:e0:d5:8b:d6:35:6e:3e:45:da:33:e2:21:55:c8:9c:86:de:22:69:7c:3f:ab:b1:fd:5a:e5:57:4d:7d:78",
+  "install_merkle_sha256": "9c:b3:80:5c:41:62:c0:9a:aa:d6:2e:10:e3:71:af:97:3e:d9:5b:ba:5d:a6:00:f5:75:11:0f:18:42:d3:f0:76",
+  "signature": "1e:f8:19:fe:a3:10:ed:5b:f6:0a:b5:bd:68:73:9e:e7:43:20:77:7e:e4:87:72:a5:10:9a:7f:5d:c1:a7:1f:68:b7:ce:a3:db:86:b4:6d:de:a5:4a:2f:4b:1d:5a:e8:69:76:f4:8e:33:ef:26:cd:29:76:e9:f1:16:8d:65:57:01"
+}
