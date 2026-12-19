@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.7",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-19T11:36:16Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.7/Anchor.zip",
+  "core_sha256": "30:59:13:89:bc:29:c2:38:5c:43:d8:13:20:3e:74:c9:8a:6e:55:c5:af:6d:f9:02:35:6e:af:05:5a:82:62:4e",
+  "notes": "Anchor v2.4.7 Closed-Source Collaborator Binary Release: Tier-1B AI Cockpit Worker Confinement & Poincare Rollover, Marrow v3.0 (US & UK News Boards, Collapsible Opinion Debates, Podcasts, Reordering & Full 8-Board Merrill Pack), Smeal + Wordless New Yorker Cartoon Monograph Compiler, Anvil v7 & Mac WebKit Shell Zoom Fix.",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "b8:61:3b:83:3f:92:7f:20:5e:31:79:7e:e1:32:b5:f9:cb:cb:13:60:b2:b5:7d:cd:6a:74:f4:81:94:be:b1:39",
+  "install_merkle_sha256": "7e:4d:bd:9b:6b:45:59:75:a4:60:9e:c9:a6:fd:0b:05:58:bd:c6:96:bc:ac:f8:51:f5:1b:7c:6c:50:1b:f9:73",
+  "signature": "28:b0:83:8e:46:50:7b:39:0c:f2:6b:70:75:3f:e3:79:3e:ac:72:f0:b4:75:33:29:9b:24:36:5c:57:32:13:d7:3e:18:38:d3:18:af:8c:9f:09:91:22:93:6b:0d:60:7b:a1:f5:2a:48:93:bb:bb:b6:6e:3c:58:39:e0:50:7b:02"
+}
