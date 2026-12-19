@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.8",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-19T17:05:00Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.8/Anchor.zip",
+  "core_sha256": "7b:57:79:5e:85:c5:88:98:0d:0c:ea:27:d1:36:f0:13:27:7d:3f:c8:60:60:0d:fc:db:06:d2:ba:ad:62:79:dd",
+  "notes": "Anchor v2.4.8 Closed-Source Collaborator Binary Release.",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "fd:b7:d9:21:06:12:71:45:d1:82:f5:7a:8c:81:c9:0f:57:6f:a4:28:e1:7f:b2:ba:32:eb:ca:16:5c:62:94:ed",
+  "install_merkle_sha256": "f0:d5:ab:20:9a:a3:70:d6:d8:6b:9f:6e:2b:fc:22:ee:02:ac:7a:a0:de:ea:3c:eb:b8:4b:70:00:91:a6:5f:f5",
+  "signature": "b0:57:d7:55:d5:a4:4e:28:7d:5c:09:af:fd:b1:11:e2:8d:c7:d7:8b:29:3b:1c:43:71:53:c6:bd:97:88:e2:9e:dc:e7:37:73:11:51:e8:52:b2:9f:0b:08:db:bb:cb:0c:8d:f2:32:30:dc:df:b1:43:b5:63:d6:9e:fd:c7:51:08"
+}
