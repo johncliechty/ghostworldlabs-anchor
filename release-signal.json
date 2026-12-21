@@ -1,0 +1,15 @@
+{
+  "schema": "anchor.release.signal.v1",
+  "channel": "stable",
+  "version": "2.4.9",
+  "min_auto_update_version": "1.5.0",
+  "published_at": "2026-12-21T03:08:13Z",
+  "repo_url": "https://github.com/johncliechty/ghostworldlabs-anchor.git",
+  "exe_zip_url": "https://github.com/johncliechty/ghostworldlabs-anchor/releases/download/v2.4.9/Anchor.zip",
+  "core_sha256": "a2:76:3f:a1:7f:ac:d5:bd:1c:61:c1:6c:3e:7a:3b:20:01:66:bd:6f:13:22:24:0d:cf:95:77:60:78:9e:5b:44",
+  "notes": "Anchor v2.4.9 Closed-Source Collaborator Binary Release (Collaborative Marrow Boards, P2P Broadcasts, Marrow Market & Cartoon Auto-Healing).",
+  "key_id": "gwl-homebase-2026-v1",
+  "exe_sha256": "e0:d7:8f:24:0b:b5:b8:38:1f:39:4e:0f:21:42:85:d7:b1:f1:52:49:51:06:52:3c:08:d0:96:58:b6:b3:66:74",
+  "install_merkle_sha256": "78:f2:c2:44:cc:a1:43:f6:16:26:f5:c9:88:9b:b0:9a:10:3d:7d:e5:09:89:99:f5:61:af:8a:f8:d9:a3:d9:93",
+  "signature": "a0:0e:78:f0:cc:d7:ca:ee:75:a5:91:73:5b:f2:ca:64:75:f0:99:94:8d:8a:8a:3e:e2:72:9c:3f:b4:29:93:18:85:52:53:26:50:c0:2c:d4:bf:4e:7e:46:31:29:df:03:e0:a5:24:cc:28:bc:b1:66:46:f4:dc:a3:d6:70:22:05"
+}
